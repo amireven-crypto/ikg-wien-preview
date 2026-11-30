@@ -40,7 +40,7 @@
 .a11y-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .a11y-reset{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--a11y-fg);border-radius:999px;background:transparent;color:var(--a11y-fg);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
 .a11y-reset svg{width:18px;height:18px;fill:currentColor}
-.a11y-statement{display:inline-flex;align-items:center;min-height:44px;color:var(--a11y-fg)!important;font-size:15px;font-weight:600;text-decoration:underline!important;text-underline-offset:3px}
+a.a11y-statement{display:inline-flex;align-items:center;min-height:44px;color:var(--a11y-fg)!important;font-size:15px;font-weight:600;text-decoration:underline!important;text-underline-offset:3px}
 @media (max-width:519px){
   .a11y-panel,.a11y-pos-right .a11y-panel,.a11y-mounted .a11y-panel{inset:auto 8px calc(8px + env(safe-area-inset-bottom,0px)) 8px;width:auto;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);padding:16px}
   .a11y-opt{min-height:68px;font-size:14px}

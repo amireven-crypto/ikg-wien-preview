@@ -478,7 +478,7 @@ p.eyebrow::after,
 .news-card.memorial {
   background: var(--color-secondary);
   border-color: transparent;
-  border-left: 3px solid var(--color-accent);
+  border-inline-start: 3px solid var(--color-accent);
 }
 .news-card h3 {
   font-family: var(--font-display);
@@ -662,8 +662,8 @@ p.eyebrow::after,
 .dept dd { margin: 0; color: var(--color-muted); text-align: right; }
 @media (max-width: 800px) {
   .contact-grid { grid-template-columns: 1fr; gap: 36px; }
-  .dept { grid-template-columns: 1fr; text-align: left; }
-  .dept dd { text-align: left; }
+  .dept { grid-template-columns: 1fr; text-align: start; }
+  .dept dd { text-align: start; }
 }
 
 /* Donate */
@@ -671,7 +671,7 @@ p.eyebrow::after,
   background: var(--color-secondary);
   border-radius: 8px;
   padding: 28px;
-  border-left: 3px solid var(--color-primary);
+  border-inline-start: 3px solid var(--color-primary);
 }
 .iban {
   font-family: var(--font-text);
@@ -754,7 +754,7 @@ p.eyebrow::after,
   content: "";
   display: inline-block;
   width: 6px; height: 6px;
-  margin-left: 6px;
+  margin-inline-start: 6px;
   margin-bottom: 2px;
   border-right: 1.5px solid currentColor;
   border-bottom: 1.5px solid currentColor;
@@ -764,7 +764,7 @@ p.eyebrow::after,
 .nav-dropdown {
   position: absolute;
   top: calc(100% - 4px);
-  left: 0;
+  inset-inline-start: 0;
   min-width: 280px;
   max-width: min(360px, 80vw);
   max-height: min(70vh, 640px);
@@ -801,7 +801,7 @@ p.eyebrow::after,
   align-items: center;
   flex-wrap: wrap;
   gap: 8px 12px;
-  margin-left: 8px;
+  margin-inline-start: 8px;
 }
 .nav-tools .nav-tool,
 .lang-switch a {
@@ -825,7 +825,7 @@ p.eyebrow::after,
 .nav-acc-toggle {
   appearance: none;
   width: 100%;
-  text-align: left;
+  text-align: start;
   background: none;
   border: 0;
   padding: 14px 0;
@@ -921,12 +921,12 @@ p.eyebrow::after,
 }
 .newsletter-lists li {
   position: relative;
-  padding: 4px 0 4px 22px;
+  padding-block: 4px; padding-inline: 22px 0;
 }
 .newsletter-lists li::before {
   content: "";
   position: absolute;
-  left: 0; top: 0.55em;
+  inset-inline-start: 0; top: 0.55em;
   width: 10px; height: 10px;
   border-radius: 2px;
   background: var(--color-accent);
@@ -975,13 +975,13 @@ p.eyebrow::after,
   border-bottom: 1px solid rgba(255,255,255,0.16);
   font-size: 0.875rem;
 }
-.footer-copy { margin-left: auto; color: rgba(255,255,255,0.78); }
+.footer-copy { margin-inline-start: auto; color: rgba(255,255,255,0.78); }
 .footer-credits { margin: 28px 0; }
 .footer-credits ul { list-style: none; padding: 0; margin: 0; }
 .footer-credits li { margin: 0 0 6px; }
 @media (max-width: 800px) {
   .footer-top, .footer-sitemap { grid-template-columns: 1fr; }
-  .footer-copy { margin-left: 0; }
+  .footer-copy { margin-inline-start: 0; }
 }
 
 .event-row h3 a { color: inherit; text-decoration: none; }
@@ -1024,7 +1024,7 @@ p.eyebrow::after,
   font-size: 1rem;
 }
 .page-content th, .page-content td {
-  text-align: left;
+  text-align: start;
   padding: 10px 12px;
   border-bottom: 1px solid var(--color-rule);
   vertical-align: top;
@@ -1053,7 +1053,7 @@ p.eyebrow::after,
 .demo-form button, .demo-form input[type="submit"] {
   margin-top: 8px;
 }
-.page-content ul, .page-content ol { margin: 0 0 16px; padding-left: 1.25em; }
+.page-content ul, .page-content ol { margin: 0 0 16px; padding-inline-start: 1.25em; }
 .page-extracted > div { margin: 0; }
 @media (max-width: 800px) {
   .page-main { padding: 32px 0 56px; }
@@ -1089,7 +1089,7 @@ html { overflow-x: hidden; }
   margin: 16px 0 24px;
   padding: 16px 18px;
   border: 1px solid var(--color-rule);
-  border-left: 3px solid var(--color-primary);
+  border-inline-start: 3px solid var(--color-primary);
   background: var(--color-secondary);
   max-width: 100%;
 }
@@ -1100,7 +1100,7 @@ html { overflow-x: hidden; }
 .demo-form-note {
   color: var(--heading-color, var(--color-navy));
   background: var(--bg-surface, #fff);
-  border-left: 3px solid var(--color-primary);
+  border-inline-start: 3px solid var(--color-primary);
   padding: 8px 12px;
 }
 
@@ -1311,7 +1311,7 @@ p.eyebrow::after,
   box-shadow: none;
   border-color: var(--color-primary);
 }
-.news-card.memorial { border-left: 3px solid var(--color-accent); }
+.news-card.memorial { border-inline-start: 3px solid var(--color-accent); }
 .erleben-grid { gap: 16px; }
 .erleben-tile { min-height: 0; padding: 18px 20px; }
 .erleben-tile h3 { font-family: var(--font-display); }
@@ -1390,10 +1390,10 @@ p.eyebrow::after,
 .breadcrumb + h1 {
   font-family: var(--font-display);
   font-size: clamp(26px, 3vw, 36px);
-  text-align: left;
+  text-align: start;
 }
 .page-content h1, .page-content h2, .page-content h3, .page-content p,
-.page-content li { text-align: left; }
+.page-content li { text-align: start; }
 
 .page-breadcrumb,
 .breadcrumb,
@@ -1787,7 +1787,7 @@ p.eyebrow::after { display: none !important; }
   text-decoration: none;
 }
 .news-card.memorial {
-  border-left: 2px solid var(--color-accent);
+  border-inline-start: 2px solid var(--color-accent);
   background: var(--bg-surface, #fff);
 }
 .news-card-img,
@@ -1976,7 +1976,7 @@ p.eyebrow::after { display: none !important; }
   align-items: center;
   gap: 6px;
   flex-shrink: 0;
-  margin-left: auto;
+  margin-inline-start: auto;
 }
 .text-size {
   display: inline-flex;
@@ -2032,7 +2032,7 @@ html.text-size-lg { font-size: 18px; }
 html.text-size-xl { font-size: 20px; }
 
 @media (max-width: 1359px) {
-  .demo-banner { font-size: 0.8125rem; line-height: 1.45; text-align: left; }
+  .demo-banner { font-size: 0.8125rem; line-height: 1.45; text-align: start; }
   a[href^="tel:"],
   a[href^="mailto:"] {
     color: var(--link-color, var(--color-primary));
@@ -2410,7 +2410,7 @@ section { padding: 72px 0; }
   overflow: hidden;
 }
 .news-card.memorial {
-  border-left: 0;
+  border-inline-start: 0;
   background: transparent;
 }
 .news-card:hover {
@@ -2687,11 +2687,7 @@ html[lang="he"] {
 
 /* Hebrew / RTL: identical layout to German (header, grids, rows, buttons, hero stay in place).
    Only text blocks (none of which are flex/grid containers) run and align right-to-left. */
-html[dir="rtl"] body { direction: ltr; }
-html[dir="rtl"] :is(h1, h2, h3, h4, h5, h6, p, li, dt, dd, blockquote, figcaption, label, legend, td, th, address, .demo-banner, .hero-caption, .page-breadcrumb, .wordmark-kicker) {
-  direction: rtl;
-}
-html[dir="rtl"] :is(a, span, strong, em, time) { unicode-bidi: plaintext; }
+html[dir="rtl"] body { direction: rtl; }
 html[dir="rtl"] :is(a[href^="tel:"], a[href^="mailto:"]) { direction: ltr; unicode-bidi: isolate; }
 
 /* Long compound words (e.g. German event titles) wrap instead of overflowing on phones. */
@@ -2816,10 +2812,7 @@ main :is(h1, h2, h3, h4) { overflow-wrap: break-word; hyphens: auto; }
   }
 }
 
-/* Hebrew: width-limited text boxes shrink to their text so they stay exactly where the German ones are. */
-html[dir="rtl"] :is(.section-head, .hero-overlay h1, .hero-overlay .lead, .hero h1, .hero .lead) {
-  width: fit-content;
-}
+
 
 /* ==========================================================================
    Design review + QA fixes, 13 Nov 2026
@@ -3072,3 +3065,24 @@ html[dir="rtl"] .nav-mobile > a:not(.btn) { direction: rtl; text-align: right; }
 /* Older readers: captions and small notes no smaller than 15px */
 .hero-caption, .cap, .newsletter-consent, .official-fig figcaption { font-size: 15px; line-height: 1.45; }
 .place-card .official-fig figcaption { font-size: 12px; }
+
+/* RTL pass 2026-11-30: Hebrew pages run fully right-to-left (body direction above).
+   Form fields: label above the field, full width - easier on phones and in every language. */
+.forms-field-wrap { margin: 0 0 14px; }
+.forms-field-wrap > .forms-field-label { display: block; margin: 0 0 6px; }
+.forms-field-wrap > :is(input:not([type="checkbox"]):not([type="radio"]), textarea, select) { display: block; width: 100%; max-width: 560px; min-height: 44px; }
+/* Directional icons point the reading way in Hebrew */
+html[dir="rtl"] .btn-more svg { transform: scaleX(-1); }
+/* Category filter list (news, events): arrow is an icon, not a photo */
+.filter-category { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 10px 16px; font-size: 1.0625rem; text-decoration: none; border-bottom: 1px solid var(--color-rule); }
+.filter-category.active { font-weight: 700; }
+.filter-category .filter-arrow { width: 16px; height: 16px; flex: none; }
+html[dir="rtl"] .filter-category .filter-arrow { transform: scaleX(-1); }
+@media (prefers-color-scheme: dark) { .filter-category .filter-arrow { filter: invert(1) brightness(1.6); } }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+/* Search form: field and button on one row, full width, large touch targets (all languages; mirrors in Hebrew) */
+#search-form { display: flex; flex-wrap: wrap; gap: 10px; max-width: 720px; }
+#search-form input[type="search"] { flex: 1 1 220px; min-height: 52px; padding: 0 16px; font-size: 1.0625rem; border: 2px solid var(--color-primary); border-radius: 8px; background: var(--color-surface); color: var(--color-text); }
+#search-form button[type="submit"] { flex: 0 0 auto; min-height: 52px; padding: 0 22px; border: 0; border-radius: 8px; background: var(--color-primary); color: #fff; font-weight: 700; font-size: 1.0625rem; cursor: pointer; }
+#search-form .demo-form-note { flex-basis: 100%; margin: 4px 0 0; }
+article.a11y-statement { display: block; }
