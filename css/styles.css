@@ -3038,3 +3038,37 @@ p.legal-de-note{margin:.5rem 0 0}
 
 /* WCAG 1.4.1: links inside footer paragraphs must not rely on colour alone */
 .site-footer p a { text-decoration: underline; text-underline-offset: 2px; }
+
+/* Team review 2026-11-30: cemetery + restaurant directories (legacy map/list markup) as a clean card grid */
+.places-head { margin: 8px 0 16px; padding: 12px 16px; background: var(--color-secondary); border-radius: var(--radius-card); }
+.places-head h1 { margin: 8px 0 12px; }
+.places-head .flex { display: flex; justify-content: space-between; gap: 12px; }
+.place-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin: 0 0 32px; }
+.place-card { display: flex; gap: 14px; align-items: flex-start; padding: 14px; background: var(--color-surface); border: 1px solid var(--color-rule); border-radius: var(--radius-card); min-width: 0; text-align: start; }
+.place-card .official-fig { flex: 0 0 72px; margin: 0; }
+.place-card .official-fig img { width: 72px; height: 72px; object-fit: cover; border-radius: 4px; display: block; }
+.place-card .official-fig figcaption { font-size: 11px; line-height: 1.3; color: var(--color-muted); margin-top: 4px; }
+.place-card > span { display: flex; flex-direction: column; gap: 4px; min-width: 0; font-size: 1rem; line-height: 1.45; overflow-wrap: anywhere; }
+.place-card h3 { font-family: var(--font-display); font-size: 1.125rem; line-height: 1.3; margin: 0 0 2px; color: var(--heading-color, var(--color-primary)); }
+.place-card a { font-weight: 600; text-decoration: underline; text-underline-offset: 2px; min-height: 24px; display: inline-block; }
+html[dir="rtl"] .place-card { direction: rtl; }
+@media (max-width: 599px) { .place-grid { grid-template-columns: 1fr; gap: 12px; } }
+
+.table-scroll:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+
+/* Team review 2026-11-30: Hebrew mobile menu - top-level items align right like their sub-items */
+html[dir="rtl"] .nav-acc-toggle { direction: rtl; text-align: right; }
+/* Mobile menu open: the floating accessibility button no longer covers the language buttons at the bottom */
+body.menu-open .nav-mobile { padding-bottom: 88px; }
+html[dir="rtl"] .nav-mobile > a:not(.btn) { direction: rtl; text-align: right; }
+.page-print { appearance: none; background: none; border: 0; padding: 10px; min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; border-radius: 6px; color: inherit; }
+.page-print:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+@media print { .site-header, .demo-banner, .site-footer, .a11y-fab, .page-print, .hero-pause { display: none !important; } }
+.demo-legal { border: 2px solid var(--color-primary); border-radius: 8px; padding: 16px 20px; margin: 0 0 32px; background: var(--color-secondary); }
+.demo-legal h2 { margin: 0 0 8px; font-size: 1.25rem; }
+.demo-legal p, .demo-legal li { font-size: 1.0625rem; line-height: 1.6; }
+.demo-legal ul { padding-inline-start: 1.25em; margin: 8px 0 12px; }
+.demo-legal a { text-decoration: underline; overflow-wrap: anywhere; }
+/* Older readers: captions and small notes no smaller than 15px */
+.hero-caption, .cap, .newsletter-consent, .official-fig figcaption { font-size: 15px; line-height: 1.45; }
+.place-card .official-fig figcaption { font-size: 12px; }

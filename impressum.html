@@ -11,7 +11,7 @@
 <link href="favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="a11y/a11y.css?v=20261118-a11y" rel="stylesheet"/>
 <script data-site="ikg" data-statement="barrierefreiheit.html" src="a11y/a11y.js?v=20261118-a11y"></script>
-<link href="css/styles.css?ver=1.9.6-a11y" rel="stylesheet"/>
+<link href="css/styles.css?ver=1.9.7-review" rel="stylesheet"/>
 <link href="css/scroll-reveal.css?ver=1.9.3" rel="stylesheet"/>
 <link href="css/fade-in-up.css?ver=1.9.3" rel="stylesheet"/>
 <link href="css/stagger-list.css?ver=1.9.3" rel="stylesheet"/>
@@ -196,17 +196,17 @@
 <div class="flex items-center pt-8 space-x-4 xs:justify-end xs:pt-4">
 <span class="text-sm text-black">
 </span>
-<a aria-label="Share via Email" class="transition-opacity duration-200 hover:opacity-80" href="#">
-<svg fill="none" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<button aria-label="Seite drucken" class="page-print transition-opacity duration-200 hover:opacity-80" data-print="" type="button">
+<svg aria-hidden="true" focusable="false" fill="none" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
 <g id="print_24px">
 <path clip-rule="evenodd" d="M19 8H18V3H6V8H5C3.34 8 2 9.34 2 11V17H6V21H18V17H22V11C22 9.34 20.66 8 19 8ZM8 5H16V8H8V5ZM16 19V17V15H8V19H16ZM18 15V13H6V15H4V11C4 10.45 4.45 10 5 10H19C19.55 10 20 10.45 20 11V15H18ZM17 11.5C17 10.9477 17.4477 10.5 18 10.5C18.5523 10.5 19 10.9477 19 11.5C19 12.0523 18.5523 12.5 18 12.5C17.4477 12.5 17 12.0523 17 11.5Z" fill="#303992" fill-rule="evenodd" id="icon/action/print_24px"></path>
 </g>
 </svg>
-</a> </div>
+</button> </div>
 </div>
 <div class="grid grid-cols-1 gap-8 my-8 md:grid-cols-12">
 <div class="md:col-span-8">
-<div class="content">
+<div class="content"><section class="demo-legal" aria-labelledby="demo-legal-h"><h2 id="demo-legal-h">Herausgeber dieser Konzept-Demo</h2><p>Diese Vorschau ist eine unaufgeforderte Design-Konzept-Demo von PIXELPOP und <strong>keine offizielle Seite der Israelitischen Kultusgemeinde Wien</strong>. Kontakt zur Demo ausschließlich per E-Mail: <a href="mailto:pixelpopsite@gmail.com">pixelpopsite@gmail.com</a>.</p><p>Hosting: GitHub Pages (GitHub, Inc., USA). Offizielle Website und offizielles Impressum der IKG Wien: <a href="https://www.ikg-wien.at/impressum" rel="noopener noreferrer" target="_blank">ikg-wien.at/impressum</a>. Der folgende Text ist das übernommene Impressum der offiziellen Website.</p></section>
 <h3 class="block header-block" dir="auto">Haftungsausschluss</h3>
 <p class="block paragraph-block" dir="auto"><b>1. Inhalt des Onlineangebotes</b></p>
 <p class="block paragraph-block" dir="auto">Der Autor übernimmt keinerlei Gewähr für die Aktualität, Korrektheit, Vollständigkeit oder Qualität der bereitgestellten Informationen. Haftungsansprüche gegen den Autor, welche sich auf Schäden materieller oder ideeller Art beziehen, die durch die Nutzung oder Nichtnutzung der dargebotenen Informationen bzw. durch die Nutzung fehlerhafter und unvollständiger Informationen verursacht wurden, sind grundsätzlich ausgeschlossen, sofern seitens des Autors kein nachweislich vorsätzliches oder grob fahrlässiges Verschulden vorliegt. Alle Angebote sind freibleibend und unverbindlich. Der Autor behält es sich ausdrücklich vor, Teile der Seiten oder das gesamte Angebot ohne gesonderte Ankündigung zu verändern, zu ergänzen, zu löschen oder die Veröffentlichung zeitweise oder endgültig einzustellen.</p>
@@ -229,7 +229,7 @@ Israelitische Kultusgemeinde Wien<br/>
 <br/>
 Tel. <a href="tel:+431531040">+43/1/531 04-0</a><br/>
 Fax. <a href="tel:+43153104109">+43/1/531 04-109</a><br/>
-E-Mail: <a> office [at] ikg-wien.at</a>
+E-Mail: <a href="mailto:office@ikg-wien.at"> office [at] ikg-wien.at</a>
 </div>
 </div>
 </div>
@@ -357,6 +357,6 @@ E-Mail: <a> office [at] ikg-wien.at</a>
 <script src="js/scroll-reveal.js?ver=1.9.3"></script>
 <script src="js/fade-in-up.js?ver=1.9.3"></script>
 <script src="js/stagger-list.js?ver=1.9.3"></script>
-<script src="js/site.js?ver=1.9.5-a11y"></script>
+<script src="js/site.js?ver=1.9.6-review"></script>
 </body>
 </html>

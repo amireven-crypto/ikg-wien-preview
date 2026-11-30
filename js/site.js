@@ -405,3 +405,13 @@
     if (e.key === 'Escape') closeAll();
   });
 })();
+
+/* Team review 2026-11-30: print button on article pages (was a dead "#" link). */
+(function () {
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-print]');
+    if (!b) return;
+    e.preventDefault();
+    window.print();
+  });
+})();
