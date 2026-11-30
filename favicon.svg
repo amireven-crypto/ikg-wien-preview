@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#101022"/>
-  <text x="32" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#ffffff">IKG</text>
+  <rect width="64" height="64" rx="12" fill="#303992"/>
+  <text x="32" y="38" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">IKG</text>
+  <rect x="20" y="45" width="24" height="5" rx="2.5" fill="#FF311B"/>
 </svg>
